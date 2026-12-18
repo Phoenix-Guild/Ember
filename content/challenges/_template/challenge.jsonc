@@ -1,0 +1,20 @@
+{
+  // A unique, lowercase ID. Use the same text for the folder name.
+  "id": "replace-with-a-short-id",
+  // A short title that tells a learner what they will do.
+  "title": "Replace with a challenge title",
+  // Choose beginner, intermediate, or advanced.
+  "level": "beginner",
+  // The programming language used in the starter code and solution.
+  "language": "Python",
+  // Explain the task in friendly, plain English. Do not include the solution.
+  "description": "Replace with a clear description of the task.",
+  // The code shown to the learner when the challenge opens.
+  "starterCode": "# Write your code below\n",
+  // Give one or more nudges, from gentle to more specific. Do not give the answer.
+  "hints": ["Replace with a gentle first hint.", "Replace with a more specific hint."],
+  // A reference solution for maintainers. The app must not show it as the answer.
+  "solution": "print(\"Replace with a solution\")",
+  // Plain-English checks that describe what a correct attempt should do.
+  "tests": ["Replace with an observable behaviour to check."],
+}

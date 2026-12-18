@@ -1,0 +1,32 @@
+name: Bug report
+description: Report something that is not working as expected.
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: 'Thanks for helping us improve Ember. Please do not include passwords, tokens, or other secrets.'
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open...\n2. Tap...\n3. See..."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone and operating system
+      placeholder: For example, iPhone 15, iOS 18

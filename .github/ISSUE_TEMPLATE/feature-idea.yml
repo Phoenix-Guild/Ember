@@ -1,0 +1,23 @@
+name: Feature idea
+description: Suggest a useful improvement for Ember.
+title: '[Idea]: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to be able to do?
+      description: Explain the problem or learning need.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What do you think could help?
+      description: Describe your idea in plain English.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other ideas you considered

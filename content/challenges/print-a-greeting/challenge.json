@@ -1,0 +1,14 @@
+{
+  "id": "print-a-greeting",
+  "title": "Print a greeting",
+  "level": "beginner",
+  "language": "Python",
+  "description": "Use print() to show the greeting Hello, world! on the screen.",
+  "starterCode": "# Write your code below\n",
+  "hints": [
+    "Python has a built-in function for showing text.",
+    "Put the text inside print() and surround it with quotation marks."
+  ],
+  "solution": "print(\"Hello, world!\")",
+  "tests": ["The program displays Hello, world! on the screen."]
+}
