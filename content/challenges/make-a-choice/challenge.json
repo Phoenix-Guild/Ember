@@ -1,0 +1,17 @@
+{
+  "id": "make-a-choice",
+  "title": "Make a choice",
+  "level": "beginner",
+  "language": "Python",
+  "description": "If score is at least 10, print Nice work! The starter code gives score a value of 12.",
+  "starterCode": "score = 12\n\n# Add an if statement below\n",
+  "hints": [
+    "An if statement runs its indented code only when a condition is true.",
+    "Compare score with 10 using >=, then indent the print() line."
+  ],
+  "solution": "score = 12\n\nif score >= 10:\n    print(\"Nice work!\")",
+  "tests": [
+    "When score is 12, the program displays Nice work!.",
+    "The condition checks whether score is at least 10."
+  ]
+}

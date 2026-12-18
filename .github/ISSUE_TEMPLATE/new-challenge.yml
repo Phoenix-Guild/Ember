@@ -1,0 +1,44 @@
+name: New challenge
+description: Suggest a beginner-friendly coding challenge.
+title: '[Challenge]: '
+labels: ['new challenge']
+body:
+  - type: markdown
+    attributes:
+      value: 'Please describe a small, beginner-friendly challenge. Do not include code that learners should not see.'
+  - type: input
+    id: title
+    attributes:
+      label: Challenge title
+      description: Keep it short and clear.
+      placeholder: Print a greeting
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Programming language
+      options:
+        - Python
+        - JavaScript
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What will the learner practise?
+      placeholder: Describe the skill in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: hints
+    attributes:
+      label: Possible hints
+      description: Give hints in order, without revealing the full answer.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes

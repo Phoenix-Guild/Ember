@@ -1,0 +1,14 @@
+{
+  "id": "use-a-variable",
+  "title": "Use a variable",
+  "level": "beginner",
+  "language": "Python",
+  "description": "Store the name Ada in a variable called name, then print the value of name.",
+  "starterCode": "name = \"\"\nprint(name)\n",
+  "hints": [
+    "A variable gives a name to a value you want to keep.",
+    "Put Ada in quotation marks on the right-hand side of the assignment."
+  ],
+  "solution": "name = \"Ada\"\nprint(name)",
+  "tests": ["The name variable stores Ada.", "The program displays Ada on the screen."]
+}
